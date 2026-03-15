@@ -6,6 +6,12 @@ FaceFit AR is a high-performance native Android application that applies real-ti
 
 ---
 
+## ScreenShots
+|           Screen 1             |         Screen 2          |         Screen 3          |
+|:------------------------------:|:------------------------------:|:-----------------------------:|
+| <img src = "/assets/pic1.jpg"> | <img src = "/assets/pic2.jpg"> | <img src = "assets/pic3.jpg"> |
+
+
 ## Architecture
 
 ```
@@ -139,6 +145,7 @@ users/{uid}
 **Target SDK:** API 34 (Android 14)
 
 ---
+
 
 ## Screens
 
